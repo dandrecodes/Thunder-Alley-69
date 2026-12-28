@@ -6,7 +6,7 @@ Thunder Alley ’69 is a single-player Windows game set in Southern California i
 
 [Gameplay trailer](Build/Thunder%20Alley%2069%20-%20Gameplay%20Trailer.mp4) · [30-second cut](Build/Thunder%20Alley%2069%20-%2030%20Second%20Spot.mp4) · [Trailer cover](Build/Thunder%20Alley%2069%20-%20Trailer%20cover.jpg) · [Rebuild the trailer](Tools/Trailer/README.md)
 
-[Title screen](Art/Screens/title.png) · [Working title and U.S. trademark search](Documents/Title%20search.md)
+[Title screen](Art/Screens/title.png)
 
 ## Play the preview
 
@@ -134,6 +134,8 @@ The physics step is 1/120 second. The C# simulation resolves longitudinal forces
 
 ## Credits and local use
 
-The project uses Godot, .NET, Meenic’s firing-order, Poly Haven materials and props, and fonts from Google Fonts. See [notices and source links](Documents/Licenses/Art.txt) and the files under `Documents/Licenses`. The game’s cars, workshop equipment and courses were built for this project. The illustrated paper, character and slip backgrounds use generated artwork.
+Thunder Alley ’69 uses [Firing Order](https://github.com/Meenic/firing-order) by **Meenic** to generate engine sounds in real time. The game adapts the simulator to reflect each car’s parts, tuning and engine wear. See the [engine audio notes](Documents/EngineAudio.md) and [MIT license](Documents/Licenses/firing-order.txt).
+
+The project also uses Godot, .NET, Poly Haven materials and props, and fonts from Google Fonts. See [notices and source links](Documents/Licenses/Art.txt) and the files under `Documents/Licenses`. The game’s cars, workshop equipment and courses were built for this project. The illustrated paper, character and slip backgrounds use generated artwork.
 
 This preview is for local evaluation. No public release, brand license or rights clearance is implied.
