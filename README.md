@@ -2,9 +2,13 @@
 
 Thunder Alley ’69 is a single-player Windows game set in Southern California in 1969. Start with $725, look for a bargain in the Ledger and work on the car in your garage. Race the local clubs, compare time slips and decide what to spend your winnings on.
 
+[![Watch the Thunder Alley ’69 gameplay trailer on YouTube](https://i.ytimg.com/vi/aFEPfNfPfPQ/maxresdefault.jpg)](https://youtu.be/aFEPfNfPfPQ)
+
+**[Watch the full gameplay trailer on YouTube](https://youtu.be/aFEPfNfPfPQ)**
+
 [Play the Windows build](Build/Thunder%20Alley%2069/Thunder%20Alley%2069.exe) · [Driver’s handbook](Documents/Driver's%20handbook.md) · [Screenshots](Documents/Showroom.html) · [Compare the cars](Documents/Model%20review.html)
 
-[Gameplay trailer](Build/Thunder%20Alley%2069%20-%20Gameplay%20Trailer.mp4) · [30-second cut](Build/Thunder%20Alley%2069%20-%2030%20Second%20Spot.mp4) · [Trailer cover](Build/Thunder%20Alley%2069%20-%20Trailer%20cover.jpg) · [Rebuild the trailer](Tools/Trailer/README.md)
+[30-second cut](Build/Thunder%20Alley%2069%20-%2030%20Second%20Spot.mp4) · [Trailer cover](Build/Thunder%20Alley%2069%20-%20Trailer%20cover.jpg) · [Rebuild the trailer](Tools/Trailer/README.md)
 
 [Title screen](Art/Screens/title.png)
 

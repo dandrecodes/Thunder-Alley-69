@@ -1,6 +1,6 @@
 # Thunder Alley ’69 trailer
 
-[Gameplay trailer](../../Build/Thunder%20Alley%2069%20-%20Gameplay%20Trailer.mp4) · [30-second cut](../../Build/Thunder%20Alley%2069%20-%2030%20Second%20Spot.mp4) · [Cover](../../Build/Thunder%20Alley%2069%20-%20Trailer%20cover.jpg)
+[Watch the full gameplay trailer on YouTube](https://youtu.be/aFEPfNfPfPQ) · [30-second cut](../../Build/Thunder%20Alley%2069%20-%2030%20Second%20Spot.mp4) · [Cover](../../Build/Thunder%20Alley%2069%20-%20Trailer%20cover.jpg)
 
 The full cut runs for 66 seconds. The shorter cut opens with the burnout and goes straight to the night drive. Both use 1920 × 1080 video at 60 fps and stereo sound at 48 kHz.
 
