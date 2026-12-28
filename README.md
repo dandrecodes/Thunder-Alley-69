@@ -2,6 +2,8 @@
 
 Thunder Alley ’69 is a single-player Windows game set in Southern California in 1969. Start with $725, look for a bargain in the Ledger and work on the car in your garage. Race the local clubs, compare time slips and decide what to spend your winnings on.
 
+The game and its gameplay trailer were created using **OpenAI Astra 6.3**.
+
 [![Watch the Thunder Alley ’69 gameplay trailer on YouTube](https://i.ytimg.com/vi/aFEPfNfPfPQ/maxresdefault.jpg)](https://youtu.be/aFEPfNfPfPQ)
 
 **[Watch the full gameplay trailer on YouTube](https://youtu.be/aFEPfNfPfPQ)**
