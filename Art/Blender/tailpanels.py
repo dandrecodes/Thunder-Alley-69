@@ -1797,7 +1797,7 @@ def _riviera_tail(q):
             p = q.blade(s*xx,y,.015)
             line('Polish',p-Y*.037,p+Y*.037,.0034,6)
         for dy in (-.033,0,.033):
-            _rear_rule(q,s*start,s*end,y+dy,.015,'Chrome',.0031,blade=True,bridge=True)
+            _rear_rule(q,s*start,s*end,y+dy,.0165,'Chrome',.0031,blade=True,bridge=True)
         _rear_anchor(s,q.blade(s*(x+w/14),y,.017))
         p = q.blade(s*.211,q.b,.013)
         box('Chrome',p,(.021,.191,.04),.006)
@@ -1828,7 +1828,7 @@ def _grand_prix_tail(q):
                     trim='Chrome',bead=.004,blade=True)
         _rear_panel(q,'Brake',s*x,y,w,.068,.005,.016,trim='Ruby',bead=.0017,blade=True)
         for xx in rng(a,b,5)[1:-1]:
-            p = q.blade(s*xx,y,.022)
+            p = q.blade(s*xx,y,.018)
             line('Chrome',p-Y*.038,p+Y*.038,.0038,6)
         _rear_panel(q,'Ruby',s*x,y,w*.186,.067,.004,.018,blade=True)
         _rear_panel(q,'Seal',s*x,y,.047,.033,.005,.022,blade=True)
@@ -1903,10 +1903,10 @@ def _amc_tail(q):
     _rear_panel(q,'Shadow',0,y,2*end,.108,.012,.006,trim='Chrome',bead=.004)
     _rear_panel(q,'Reflector',0,y,2*x,.062,.005,.012,trim='Nickel',bead=.003)
     for s in (-1,1):
-        _rear_panel(q,'Brake',s*(x+end)/2,y,end-x-.008,.069,.005,.014,
+        _rear_panel(q,'Brake',s*((x+end)/2-.005),y,end-x-.018,.069,.005,.014,
                     trim='Ruby',bead=.0024)
         for dy in (-.017,.017):
-            _rear_rule(q,s*(x+.126),s*end,y+dy,.015,'Ruby',.0012)
+            _rear_rule(q,s*(x+.126),s*(end-.012),y+dy,.015,'Ruby',.0012)
         _rear_panel(q,'Seal',s*(x+.067),y,.085,.046,.005,.018)
         _rear_panel(q,'Lens',s*(x+.067),y,.082,.043,.004,.021,base=.017,trim='Polish',bead=.003)
         torus('Alloy',q.point(s*(x+.067),y,.019),Z,.018,.002,16,5)
@@ -1985,7 +1985,7 @@ def _cyclone_tail(q):
         _rear_panel(q,'Polish',s*x,y,end-start,.156,.024,.013,
                     base=-.029,trim='Chrome',bead=.006)
         _rear_panel(q,'Brake',s*x,y,end-start-.023,.099,.011,.019,trim='Ruby',bead=.002)
-        _rear_panel(q,'Lens',s*(start+.056),y,.058,.068,.005,.028,base=.024,trim='Polish',bead=.005)
+        _rear_panel(q,'Lens',s*(start+.056),y,.058,.068,.005,.028,base=.0203,trim='Polish',bead=.005)
         for sign in (-1,1):
             _rear_rule(q,0,s*start,y+sign*.046,.027,'Chrome',.0036)
             _rear_rule(q,s*start,s*(end-.004),y+sign*.046,.027,'Chrome',.0036,bridge=True)

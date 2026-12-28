@@ -1,16 +1,16 @@
 # Car ID | exhaust outlet | minimum setback in mm from rear bumper datum
-# Corvette tips always reach the setback. Thunderbird tips meet fixed bumper openings.
+# "Reach" outlets always extend to the setback. The others stop at their stock length if that is shorter.
 210|Shallow|198
 falcon|High|116
 mustang|High|280
 charger|Outlet|310
 deuce|Shallow|117
-impala|Outlet|175
+impala|Outlet|175|Reach
 nova|Outlet|245
 chevelle|Outlet|280
 gto|Outlet|280
 camaro|Down|310
-runner|Outlet|245
+runner|Outlet|245|Reach
 dart|Outlet|245
 pickup|Shallow|117
 deluxe|Shallow|117
@@ -19,26 +19,26 @@ merc|Offset|91
 old88|Offset|91
 starliner|Outlet|280
 f100|Shallow|117
-belair|Drop|91
+belair|Drop|91|Reach
 delivery|Turn|91
 rambler|Outlet|205
 ranchero|Outlet|245
-elcamino|Outlet|245
+elcamino|Outlet|245|Reach
 f85|Outlet|245
 comet|Outlet|280
 signet|Outlet|280
-tempest|Down|245
+tempest|Down|245|Reach
 custom|Turn|91
 buick|Outlet|91
-biscayne|Down|205
+biscayne|Down|205|Reach
 catalina|Outlet|280
-galaxie|Outlet|205
+galaxie|Outlet|205|Reach
 d330|Outlet|205
 savoy|Outlet|245
 riviera|Outlet|280
-tbird|Ports|43
+tbird|Ports|43|Reach
 avanti|Outlet|310
-corvette|Outlet|25
+corvette|Outlet|25|Reach
 cougar|Outlet|310
 barracuda|Outlet|310
 firebird|Outlet|310
@@ -51,4 +51,4 @@ coronet|Outlet|245
 torino|Outlet|245
 gs|Down|355
 gp|Down|310
-cyclone|Outlet|280
+cyclone|Outlet|280|Reach

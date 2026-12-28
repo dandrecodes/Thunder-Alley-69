@@ -102,7 +102,7 @@ def gearbox():
     scale = min(.985, car.W*.5/.863, (coachwork.pivots['Hood'].y+.031-.018)/1.02)
     if car.year < 1942:
         scale *= .785 if car.year < 1935 else .909
-    z = max(car.Zf, car.F+.795*scale)
+    z = car.engine_station(scale)
     if car.model == 'f100':
         z = car.Zf+.072
     elif car.year < 1942:

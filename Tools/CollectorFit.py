@@ -100,16 +100,16 @@ def powertrain(gear, drop):
 
 
 def first_shift():
-    return .180 if car.year < 1935 else .150 if car.year < 1942 else 0
+    return .180 if car.year < 1935 else .150 if car.year < 1942 or car.model == 'tbird' else 0
 
 
 def pipes(gear):
     # Match ExhaustFit.Fit, including the fixed through-body outlets.
     scale, origin = scale_and_origin()
-    _, bend, setback = next(r for r in car.records('exhaust') if r[0] == car.model)
-    joint, lip = 1.823, 2.493
+    _, bend, setback, *reach = next(r for r in car.records('exhaust') if r[0] == car.model)
+    joint, lip = 1.823, 2.545 if bend == 'Ports' else 2.493
     stock = origin.z + lip*scale.z
-    end = stock if bend == 'Ports' else car.Rr - int(setback)*.001 if car.model == 'corvette' else min(car.Rr - int(setback)*.001, stock)
+    end = car.Rr - int(setback)*.001 if reach else min(car.Rr - int(setback)*.001, stock)
     stretch = 1 + (end-stock)/((lip-joint)*scale.z)
     for side in ('Left', 'Right'):
         main = gear[side+'Pipe']

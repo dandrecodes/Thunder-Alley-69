@@ -1,9 +1,14 @@
 """Pressed inner wings, radiator frame and engine cradle. Loaded by automobiles.py."""
 
+def engine_station(scale):
+    # Match EngineMount.For in Downpipes.cs. The Thunderbird carries its
+    # engine well behind the axle, clear of a very short front overhang.
+    return max(Zf,F+(.995 if model=='tbird' else .795)*scale)
+
 def engine_datum():
     # Match CarModel's non-vintage motor placement, independent of the skin.
     scale=min(.985,hw/.863,(top(hoodend)-.018)/1.02)
-    return scale,max(Zf,F+.795*scale)
+    return scale,engine_station(scale)
 
 def cradle(z,x0,y0,height):
     # Fold up the horns behind the bumper. The narrow waist carries the
@@ -31,7 +36,8 @@ def tucked_frame():
 def frame_kick():
     # Rise of the horns and height of the channel below the lower tank.
     # Some radiators hang lower between the rails than the others.
-    return {'210':(.042,.312),'delivery':(.036,.312),'nova':(.042,.304),'corvette':(.095,.338)}.get(model,(.087,.322))
+    return {'210':(.042,.312),'delivery':(.036,.312),'nova':(.042,.304),
+            'impala':(.042,.304),'elcamino':(.042,.304),'biscayne':(.042,.304),'belair':(.042,.304),'corvette':(.095,.338)}.get(model,(.087,.322))
 
 def under_rad():
     # Rolled channel. The center drops away under the lower hose and tank.
@@ -39,7 +45,7 @@ def under_rad():
     pony=model=='mustang' or tucked_frame()
     z=F+(.243 if model=='camaro' else .258 if pony else .344)
     end,high,h=cradle(z,0,0,0)
-    center=min(high,.37*scale-.048) if z>engine_z-.74*scale else high
+    center=min(high,.37*scale-(.056 if model=='tempest' else .048)) if z>engine_z-.74*scale else high
     if pony:
         # On the shorter front clip the channel turns up just ahead
         # of the lower tank, in line with the two frame horns.

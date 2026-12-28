@@ -86,7 +86,7 @@ def exhaust():
         part.tip = len(part.local)
         part.include(side+end)
         return part
-    bends = {shape for _,shape,_ in car.records('exhaust')}
+    bends = {row[1] for row in car.records('exhaust')}
     return {shape: [pipe(side, shape) for side in ("Left", "Right")] for shape in bends}
 
 
@@ -95,12 +95,12 @@ def pipe_contacts(tail, pipes, label='tail'):
     # Mirror Gear.Scale, Gear.Position and Lowered in CarModel.cs.
     # Test in body space, so lowering the body raises the pipes by 38.1 mm.
     # Use the same apron clearances as ExhaustFit in the game.
-    _,bend,mm_setback = next(row for row in car.records('exhaust') if row[0]==car.model)
+    _,bend,mm_setback,*reach = next(row for row in car.records('exhaust') if row[0]==car.model)
     pipes = pipes[bend]
-    joint, lip = 1.823, 2.493
+    joint, lip = 1.823, 2.545 if bend == 'Ports' else 2.493
     stock = (car.Zf + car.Zr) / 2 + lip * car.B / 2.8
     inset = int(mm_setback)*.001
-    end = stock if car.model == "tbird" else car.Rr - inset if car.model == "corvette" else min(car.Rr - inset, stock)
+    end = car.Rr - inset if reach else min(car.Rr - inset, stock)
     stretch = 1 + (end - stock) / ((lip - joint) * car.B / 2.8)
     for height in (0, .0381):
         for side, pipe in zip(("left", "right"), pipes):

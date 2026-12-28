@@ -86,7 +86,7 @@ def placements():
     # 1949 Mercury, 1950 Oldsmobile and Starliner accept flathead swaps.
     belt = mesh.pivots['Hood'].y + .031
     scale = min(.985, car.W*.5/.863, (belt-.018)/1.02)
-    z = max(car.Zf, car.F+.795*scale)
+    z = car.engine_station(scale)
     if car.year < 1942:
         scale *= .785 if car.year < 1935 else .909
         z = max(car.Zf+.16, car.F+.657*scale+.344)

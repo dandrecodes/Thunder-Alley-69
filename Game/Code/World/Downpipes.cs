@@ -11,7 +11,7 @@ readonly record struct EngineMount(double Scale,double Z)
     {
         double scale=Math.Min(.985,Math.Min(m.Width*.0127/.863,(belt-.018)/1.02));
         if(m.Year<1942)scale*=m.Year<1935?.785:.909;
-        double z=Math.Max(m.FrontZ,m.Length*-.0127+.795*scale);
+        double z=Math.Max(m.FrontZ,m.Length*-.0127+(m.Id=="tbird"?.995:.795)*scale);
         if(m.Id=="f100")z=m.FrontZ+.072;
         if(m.Year<1942)z=Math.Max(m.FrontZ+.16,m.Length*-.0127+.657*scale+.344);
         return new(scale,z);

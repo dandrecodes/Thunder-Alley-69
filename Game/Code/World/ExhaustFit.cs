@@ -9,22 +9,24 @@ static partial class ExhaustFit
 {
     public static readonly string[] Bends=["Outlet","Shallow","Offset","Turn","Drop","High","Down","Ports"];
     // The Blender sweep reads this table too. Setbacks are in millimeters.
-    static readonly Dictionary<string,(string Shape,int Setback)> Outlets=
+    static readonly Dictionary<string,(string Shape,int Setback,bool Reach)> Outlets=
         Godot.FileAccess.GetFileAsString("res://Data/exhaust.txt")
             .Split('\n',StringSplitOptions.TrimEntries|StringSplitOptions.RemoveEmptyEntries)
             .Where(row=>!row.StartsWith('#')).Select(row=>row.Split('|'))
-            .ToDictionary(f=>f[0],f=>(f[1],int.Parse(f[2],System.Globalization.CultureInfo.InvariantCulture)));
+            .ToDictionary(f=>f[0],f=>(f[1],int.Parse(f[2],System.Globalization.CultureInfo.InvariantCulture),f.Length>3&&f[3]=="Reach"));
 
     public static string Bend(Model? model)=>model==null?"Outlet":Outlets[model.Id].Shape;
 
+    static double Lip(string bend)=>bend=="Ports"?2.545:2.493;
+
     public static Vector3 Mouth(Model m,int side)
     {
-        var (bend,setback)=Outlets[m.Id];
+        var (bend,setback,reach)=Outlets[m.Id];
         double y=bend switch {"Shallow"=>.252,"Offset"=>.215,"Turn"=>.188,"Drop"=>.155,
             "High"=>.343,"Down"=>.236,"Ports"=>.333,_=>.299};
-        double z=(m.FrontZ+m.RearZ)/2+(bend=="Ports"?2.545:2.493)*m.Wheelbase*.0254/2.80;
-        if(m.Id=="corvette")z=m.Length*.0127-setback*.001;
-        else if(m.Id!="tbird")z=Math.Min(z,m.Length*.0127-setback*.001);
+        double z=(m.FrontZ+m.RearZ)/2+Lip(bend)*m.Wheelbase*.0254/2.80;
+        double end=m.Length*.0127-setback*.001;
+        z=reach?end:Math.Min(z,end);
         return V(side*(bend=="Ports"?.765:.48)*m.Width*.0127/.94,y*m.Radius/.35,z);
     }
 
@@ -32,15 +34,16 @@ static partial class ExhaustFit
     {
         string chosen=Bend(model);
         double stretch=1;
-        const double joint=1.823,lip=2.493;
-        if(model!=null&&model.Id!="tbird") {
+        const double joint=1.823;
+        double lip=Lip(chosen);
+        if(model!=null) {
             // Bumper and tail panel ports need a fixed outlet position.
-            double inset=Outlets[model.Id].Setback*.001;
+            var outlet=Outlets[model.Id];
             double scale=model.Wheelbase*.0254/2.80;
             double stock=(model.FrontZ+model.RearZ)/2+lip*scale;
-            double end=model.Length*.0127-inset;
-            // The long tail of the Sting Ray needs a longer outlet than stock.
-            if(model.Id!="corvette")end=Math.Min(stock,end);
+            double end=model.Length*.0127-outlet.Setback*.001;
+            // Long tails behind the rear axle need a longer outlet than stock.
+            if(!outlet.Reach)end=Math.Min(stock,end);
             stretch+=(end-stock)/((lip-joint)*scale);
         }
         // These cars carry flat mufflers inboard of their frame rails.
@@ -52,7 +55,7 @@ static partial class ExhaustFit
                 else if(loose)center.Free();
                 else center.Visible=false;
             }
-            // The small prewar cars carry the motor behind the front axle.
+            // The prewar cars and the Thunderbird carry the motor behind the front axle.
             // Slide the first clamp and its wrench mark back as a unit.
             if(find(side+"Hanger") is {} hanger)hanger.Position=Z*FirstShift(model);
             foreach(string shape in Bends) {
@@ -68,5 +71,5 @@ static partial class ExhaustFit
             }
         }
     }
-    static float FirstShift(Model? model)=>model?.Year switch {<1935=>.18f,<1942=>.15f,_=>0};
+    static float FirstShift(Model? model)=>model?.Id=="tbird"?.15f:model?.Year switch {<1935=>.18f,<1942=>.15f,_=>0};
 }

@@ -289,9 +289,9 @@ class _Front:
         side = self._valance_end(s,0,t)
         linear = self.apron(s,0).lerp(sidepos(s,hf,rocker(hf)),t)
         inside = 1-u**4
-        # The lower radiator tanks on the two compact Chevrolets sit
+        # The lower radiator tanks on these cars sit
         # immediately above this return, including at the ends of idle roll.
-        rise = .013 if model in ('nova','camaro') else .023
+        rise = {'nova':.013,'camaro':.013,'impala':.013,'runner':.013,'dart':.009,'comet':-.018}.get(model,.023)
         target = V((u*outer(hf,rocker(hf)),q.y+rise*inside,hf+.106*inside))
         return q.lerp(target,t)+(side-linear)*abs(u)**6-Y*.003*sin(pi*t)*inside
 

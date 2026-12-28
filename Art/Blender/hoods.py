@@ -436,7 +436,7 @@ def _inner_hood(p):
 def _induction_space():
     """Same fixed V8 datum as CarModel. Neither hood option moves the mill."""
     scale = min(.985, hw/.863, (top(hoodend)-.018)/1.02)
-    z = max(Zf, F+.795*scale)
+    z = engine_station(scale)
     # mill.py: the two studs rise 207 mm above the raised dual quad bases.
     # Allow for the idle motion and for the edge moving as the hood opens.
     crown = (.799+.127+.207)*scale+.024
