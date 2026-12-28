@@ -1,0 +1,53 @@
+# Car ID | body details to compare
+210|Follow the wraparound windshield into the upright door post. The side spear breaks at the latch. The hood carries a twin-fin ornament above the square grille.
+falcon|The single round headlights sit back inside the grille. At the rear, compare the circular lenses and ribbed panel with the Ranchero.
+mustang|Look for the recessed grille, straight hardtop and small rise behind the door handle. Three separate red lenses sit in each chrome frame. The round fuel cap sits between them.
+charger|The headlight doors follow the dark grille. The rear window sits between two long roof pillars above four round taillights. The grille reference shows an R/T.
+deuce|The short windshield, pointed radiator shell and taillights on stalks distinguish the roadster. Some photos show a folding top. The game car runs open.
+impala|Follow the straight roof and long side molding to the rear corners. Each side has three round lamps with a clear center in the middle lamp.
+nova|Compare the square headlight surrounds and steep rear pillar. The low rear wheel opening ends just ahead of the upright taillight.
+chevelle|The grille narrows between two pairs of headlights. The rear pillars extend past the glass, and bright trim outlines the black trunk panel.
+gto|Check the stacked headlights, divided grille and rear pillars. Three horizontal slots on each side reveal the taillights behind the bodywork.
+camaro|The grille runs around the large round lamps. Look for a short rear side window and a clear inner section in each rear light housing.
+runner|The paired headlights frame two rows of grille openings. Compare the two red reflector strips on the trunk with the brake lights at the outer ends.
+dart|The hood and grille rise together in the center. Compare the long, straight shoulder and low rear wheel opening. The reference car has a modified hood.
+pickup|The fuel filler sits on the cowl below the upright windshield. Check the separate fenders, spare wheel and bed sides. The game truck has an open cab.
+deluxe|Follow the domed roof over the split windshield and rounded rear windows. The center grille projects forward. Each rear fender carries a red chevron.
+willys|The 1941 grille has fine vertical bars. The reference coupe has a mesh insert and missing bumpers. Follow the rounded roof toward the two rear panes.
+merc|Compare the split windshield, broad roof and rounded rear side windows of the two-door coupe. The rain gutters curve down behind the windows.
+old88|Compare the Club Coupe’s rounded roof above the door with the curve of the rear side window. The chrome rain gutter follows the glass down to the wide rear pillar.
+starliner|The long hood and low roof meet a narrow rear pillar. Look for tall corner lenses and a small raised trunk badge.
+f100|Look at the wraparound windshield corners, V-shaped grille bar and separate rear fenders. The grille and cab views include close-up photos of a restored truck.
+belair|Compare the swept windshield posts, flared rear fins and ribbed quarter insert. The side reference has custom wheels and a lower stance.
+delivery|The side spear stops below the solid cargo panel. The rear window rises with the top-hinged door, between the two chrome lamp housings.
+rambler|Check the short roof, upright rear pillar and round taillights with small reverse lamps.
+ranchero|The Falcon front meets a short cab and long ribbed bed. The circular rear lights stay on the quarters when the tailgate drops.
+elcamino|Compare the narrow rear cab posts, raised bed rails and vertical tail lamps. The gate opens between the two lamp housings.
+f85|Compare the sloping pillar behind the rear door and the long cargo windows. Three red cells stack on each side of the tailgate.
+comet|The upper headlights sit farther apart than the lower pair. Follow the side trim into the rear quarter, then look for four bright horizontal bars across the lamp panel.
+signet|Two sloped grille ribs frame the center V. At the back, the narrow red lenses sit above round clear lamps.
+tempest|The roof rack follows the long wagon roof. Check the angled post behind the rear door and the short ribs below the rear lamps.
+custom|The two-tone paint break follows the bright side trim and its step at the door. Large round lights sit at the ends of the rear fins.
+buick|Look at the forward curve of the windshield corners, canted headlights and fins that run out past the trunk. The rear window extends around the roof corners.
+biscayne|The upright center post separates the door and quarter windows. Two round red lamps per side distinguish this rear panel from the Impala’s.
+catalina|Compare the stacked front lamps and the broad, thin roof edge. Three horizontal lenses turn around each rear corner.
+galaxie|The sports hardtop has a long sloping back window. Follow the two side moldings toward the large round taillights.
+d330|The grille has six framed sections. The inner headlights sit lower than the outer pair. At the rear, look for two slim rectangular lenses on either side of the plate.
+savoy|The grille bows forward at its seven upright ribs. The rear lamp bezels step down beside the plate. The photo set includes a tribute car.
+riviera|Follow the nearly level roof to the sloping rear pillars. Compare the angle of the rear side glass with the edge of the pillar. The outer shutters open to reveal stacked lights.
+tbird|Check the wraparound glass, portholes in the removable-style hardtop and low rear wheel skirts. Some references show the car with the top off.
+avanti|The rounded nose has no conventional upper grille. Compare the upswept quarter windows, broad rear glass and lamps that wrap onto the fenders.
+corvette|The hidden headlamps open above the split bumpers. Check the curved rear glass and four round lamps. The game adds an opening rear panel for service access.
+cougar|The grille blades conceal the lamps when they are off. At the rear, vertical chrome fins cover two wide red lens panels.
+barracuda|Compare the rounded grille openings and narrow painted divider. The broad reflector moves with the trunk lid. The brake lights stay on the rear corners.
+firebird|Bright trim joins the two grilles at the center beak. Check the small vents behind the door and the narrow rear light slots.
+amx|The short two-seat cabin flows into a long sloping back window. Look for the circular AMX lettering on the rear pillars and the reflector between the red lenses.
+javelin|Compare the two recessed grilles and chrome divider with the single opening on the AMX. Round amber turn signals sit below the headlights.
+442|The front bumper steps down between the lamp pairs. The side trim follows the sill, and two slim vertical lenses frame the dark rear panel.
+fairlane|The stacked lamp housings lean into the fenders. A clear strip separates each pair of rear lights and lines up with the panel trim.
+gtx|The outer headlights sit a little higher than the inner pair. When the trunk opens, the clear rear lenses move with the lid and the red lenses stay on the body.
+coronet|Fine vertical ribs follow the shallow center peak of the grille. Similar bright fins cover the rear lamps and surround the dark center panel.
+torino|The trailing edge of the side window curves up and back toward five short ribs. Follow the SportsRoof down to the short rear deck.
+gs|The rear corner of the side window forms a point below the roof. The rear quarter rises above the wheel before turning down into the bumper lamps.
+gp|The long hood ends in a projecting V-shaped grille. Compare the small rear side windows, wide roof pillars and recessed back window.
+cyclone|Three ribs follow the upswept side glass. The roof continues almost to the trunk edge above a recessed black lamp panel.

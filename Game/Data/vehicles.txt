@@ -1,0 +1,53 @@
+# id|year|make|model|shape|length|width|height|wheelbase|front overhang|tire diameter|curb pounds|engine|box|rear|ask|finish|roof|face|rear lights|plate
+210|1955|Chevrolet|210|post|195.6|74|60.5|115|34.1|28|3230|c265|3|3.70|325|397e81|e9d9bc|egg|shield|KTX 528
+falcon|1964|Ford|Falcon Futura|sedan|181.6|71.6|54.5|109.5|31.5|25.6|2735|f260|3|3.25|575|a6babc|f1e7d3|single|jet|MDL 916
+mustang|1965|Ford|Mustang hardtop|pony|181.6|68.2|51.1|108|32.5|25.4|2780|f289e|4|3.00|1290|901c2b|731a26|stallion|triple|RLZ 365
+charger|1968|Dodge|Charger|tunnel|208|76.6|53.2|117|40|27|3700|m383|A|3.23|2595|ce5120|1f2021|hide|double|XHR 383
+deuce|1932|Ford|Roadster|rod|165.5|67|58|106|21.5|29|2200|flat21|3|4.11|785|171f24|252b2c|rod|drop|LBR 032
+impala|1964|Chevrolet|Impala SS|hardtop|209.9|79.6|55.1|119|38|27.3|3590|c327|P|3.36|1375|b71e29|b71e29|quad|six|NMA 614
+nova|1966|Chevrolet|Chevy II Nova SS|sedan|183|71.3|54.2|110|31|25.4|2890|c327l|4|3.55|1780|356789|356789|single|post|SEB 327
+chevelle|1966|Chevrolet|Chevelle SS 396|flying|197|74.6|52.8|115|37|26.5|3520|c396|4|3.55|2045|a22824|222020|quad|side|TBN 396
+gto|1966|Pontiac|GTO|flying|206.4|74.4|53|115|40|26.5|3530|p389|4|3.55|2250|373e62|25252a|stack|slats|SPC 389
+camaro|1967|Chevrolet|Camaro SS 350|pony|184.7|72.5|51.4|108|32|25.5|3100|c350|4|3.31|2195|d7bd55|d7bd55|single|bar|UPP 678
+runner|1968|Plymouth|Road Runner|flying|202.7|76.4|53.7|116|38|27.2|3660|m383h|A|3.23|2450|4a7f9f|4a7f9f|quad|twin|VGM 727
+dart|1969|Dodge|Dart Swinger 340|sedan|195.1|69.6|53.9|111|36|25.9|3160|m340|4|3.55|2495|7ca24e|7ca24e|single|side|YMV 340
+pickup|1929|Ford|Model A Roadster pickup|buck|165|67|65|103.5|22|30|2150|a200|3|3.78|270|5c6553|25251f|rod|drop|B 73 429
+deluxe|1940|Ford|De Luxe coupe|fat|188.3|72.8|66.7|112|30|29.4|2960|flat24|3|3.78|520|262933|262933|v|drop|JHC 840
+willys|1941|Willys|Americar coupe|fat|180.5|69|64|104|29|28|2290|w134|3|4.33|470|7a2629|7a2629|oval|drop|DWL 141
+merc|1949|Mercury|Eight coupe|chop|206.8|76.5|64.8|118|38|29|3510|flat255|3|3.92|430|323e4c|323e4c|teeth|oval|FLC 049
+old88|1950|Oldsmobile|88 Club Coupe|chop|202|75.4|63.5|119.5|39|29|3690|o303|H|3.42|410|759998|cfceaf|teeth|drop|JRM 088
+starliner|1953|Studebaker|Commander Starliner|slope|201.9|71.2|56.3|120.5|37|28|3100|s232|3|3.54|320|adab8e|f0dfbc|split|drop|HRE 532
+f100|1956|Ford|F-100|truck|189.1|75.3|75.3|110|35.8|29.1|3340|y272|3|3.92|445|ac2521|ac2521|truck|drop|H 42 156
+belair|1957|Chevrolet|Bel Air hardtop|fin|200|73.9|58|115|36|28|3370|c283|P|3.36|875|d1422a|efe1c7|teeth|fin|EMB 057
+delivery|1956|Chevrolet|Sedan Delivery|panel|197.5|74|62|115|34.8|28|3470|c265|3|3.70|420|9eaa97|9eaa97|teeth|shield|C 84 256
+rambler|1963|Rambler|American 440|sedan|173.1|70.4|55.8|100|32|25.6|2570|r196|3|3.31|295|c9b98c|f5e7cb|single|post|JAK 440
+ranchero|1964|Ford|Ranchero|ute|189|71|55|109.5|31.5|26|2760|f260|3|3.25|795|b2c591|e6dfc3|single|jet|P 26 903
+elcamino|1964|Chevrolet|El Camino|ute|199|74.6|55.2|115|35.4|26.5|3210|c283|P|3.36|935|254357|254357|quad|post|M 81 543
+f85|1964|Oldsmobile|F-85 wagon|wagon|203|73.8|56.9|115|36|27|3590|o330|A|3.23|815|b7b4a0|e3dccc|quad|post|LVC 085
+comet|1965|Mercury|Comet Caliente|sedan|195|73.5|54.3|114|35|26|2990|f289|4|3.25|1090|b27554|221e1c|stack|side|PVZ 904
+signet|1965|Plymouth|Valiant Signet|sedan|188.2|70.8|53.9|106|34.6|25.8|2850|m273|3|3.23|710|497f89|497f89|single|post|NAB 584
+tempest|1965|Pontiac|Tempest Custom wagon|wagon|203.6|74.4|57.8|115|38|27|3650|p326|P|3.23|890|8096aa|f1e9d7|stack|post|PTD 651
+custom|1957|Ford|Custom 300|fin|201.6|78|56.2|116|37|28|3380|y292|3|3.56|530|367776|ebe2c8|single|jet|KJR 300
+buick|1959|Buick|LeSabre|wide|217.4|80.7|56.6|123|40.2|28.7|4230|b364|D|3.23|610|b0a595|f2e4c7|slant|jet|JJH 953
+biscayne|1962|Chevrolet|Biscayne|sedan|209.6|79|55.6|119|38.4|27|3490|c283s|3|3.36|670|b0c3c0|b0c3c0|quad|double|AVW 409
+catalina|1963|Pontiac|Catalina|wide|211.6|78.6|55.2|120|39|27.8|3820|p389s|A|3.08|945|323b4f|e7e3d0|stack|bar|FKA 963
+galaxie|1963|Ford|Galaxie 500 Sports Hardtop|slope|209.9|79.9|55.4|119|39|27.4|3830|fe390|4|3.50|1375|92202a|92202a|quad|jet|JDA 500
+d330|1963|Dodge|330|sedan|208.1|75.6|55.1|119|38|27.5|3490|m318p|3|3.23|690|cdc4ad|cdc4ad|quad|jet|HMS 330
+savoy|1964|Plymouth|Savoy|sedan|206|75.6|54|116|40|27|3520|m318p|A|3.23|820|a7bdc4|a7bdc4|quad|twin|MHB 426
+riviera|1965|Buick|Riviera|wide|208|76.6|53|117|39|27.2|4160|b401|A|3.07|1770|24292c|24292c|clams|side|PFS 401
+tbird|1957|Ford|Thunderbird|bird|181.4|72.8|52|102|36|27|3180|y312|A|3.10|2095|f0e9d1|efdfc3|single|jet|GFT 312
+avanti|1963|Studebaker|Avanti R1|glass|192.5|70.4|53.6|109|39|26.8|3150|s289|4|3.73|1875|a4936e|a4936e|smooth|side|LEZ 287
+corvette|1965|Chevrolet|Corvette Sting Ray|vette|175.1|69.6|49.8|98|31.9|26.5|3090|c327v|4|3.70|3125|952228|952228|smooth|double|PJP 365
+cougar|1967|Mercury|Cougar|pony|190.3|71.2|51.8|111|35|26|3140|f289|A|3.00|1875|86764d|212324|hide|slats|UAM 827
+barracuda|1968|Plymouth|Barracuda Formula S|fast|192.8|71.6|52.8|108|37|26|3150|m340|4|3.55|2275|366357|366357|split|bar|XYB 340
+firebird|1968|Pontiac|Firebird 400|pony|188.8|72.6|51.5|108|36|26.4|3430|p400|4|3.36|2575|ab562e|242320|split4|slats|VDB 400
+amx|1968|AMC|AMX|stub|177.3|75.1|51.8|97|36|26.3|3190|a390|4|3.54|2325|315478|315478|single|bar|WWT 390
+javelin|1969|AMC|Javelin SST|fast|189.2|75.1|51.8|109|36|26.3|3150|a343|4|3.54|2460|d79e33|242324|single|bar|XRS 343
+442|1966|Oldsmobile|4-4-2|flying|204.2|76.3|54.2|115|39|27|3610|o400|4|3.55|1935|5c2736|252627|quad|side|RKC 442
+fairlane|1967|Ford|Fairlane GT|flying|197|74.7|54.8|116|36|26.7|3450|fe390g|4|3.25|1960|293f58|293f58|stack|post|UHA 390
+gtx|1967|Plymouth|Belvedere GTX|hardtop|202.7|75.3|53.7|116|38|27.2|3670|m440|A|3.23|2520|ad2b27|252525|quad|bar|WBA 440
+coronet|1967|Dodge|Coronet R/T|hardtop|203|76.7|53.5|117|38|27.2|3690|m440|4|3.54|2540|d7c489|252525|quad|twin|UHM 426
+torino|1968|Ford|Torino GT SportsRoof|fast|201|74.5|52.6|116|38|26.7|3480|f302|4|3.25|2245|36696d|36696d|quad|bar|XCJ 428
+gs|1968|Buick|GS 400|flying|202.2|75|53.8|112|41|27|3610|b400|A|3.42|2430|57756a|272622|quad|side|WAA 400
+gp|1969|Pontiac|Grand Prix SJ|tunnel|210.2|75.7|52.7|118|44|27.4|4050|p428|A|3.23|3460|3d554c|202322|split4|slats|YTG 428
+cyclone|1969|Mercury|Cyclone CJ|fast|207|76.4|53.2|116|40|26.6|3650|fe428|4|3.50|2910|d8b441|d8b441|quad|side|ZBB 428

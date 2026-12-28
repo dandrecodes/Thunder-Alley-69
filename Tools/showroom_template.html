@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Thunder Alley ’69 • In-game photographs</title>
+<style>
+@font-face{font-family:Sign;src:url('../Game/Assets/Fonts/Yellowtail-Regular.ttf')}
+@font-face{font-family:Display;src:url('../Game/Assets/Fonts/BarlowCondensed-Bold.ttf')}
+@font-face{font-family:Text;src:url('../Game/Assets/Fonts/Barlow-Medium.ttf')}
+@font-face{font-family:Type;src:url('../Game/Assets/Fonts/SpecialElite-Regular.ttf')}
+:root{color-scheme:dark;--ink:#14201e;--cream:#fff2d7;--gold:#ffbc50;--blue:#9bd2c7;--line:#465351;font:17px/1.46 Text,Arial,sans-serif;color:var(--cream);background:#131b1b}
+*{box-sizing:border-box}
+body{margin:auto;max-width:1920px;padding:18px clamp(16px,3vw,60px) 30px}
+header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header{border-bottom:1px solid var(--line);padding-bottom:15px}
+.brand{color:var(--gold);font:clamp(34px,3.6vw,56px)/1.15 Sign,cursive}
+header span,.kicker,button,.label{font:18px/1.1 Display,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+header span{color:#bfd3c8}
+a{color:var(--blue);text-underline-offset:4px}
+a:hover{color:var(--gold)}
+button{color:inherit;border:0;background:none;cursor:pointer;padding:0}
+button:focus-visible,a:focus-visible{outline:2px solid #ffda74;outline-offset:3px}
+nav{flex-wrap:wrap;gap:2px clamp(16px,2.6vw,48px);justify-content:start;margin:14px 0 19px}
+nav button{padding:10px 0;color:#bed0c7;border-bottom:3px solid transparent}
+nav button[aria-pressed=true]{color:var(--gold);border-color:currentColor}
+nav button:hover,.close:hover{color:var(--gold)}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(282px,22%);background:#1b2928}
+#open{display:block;position:relative;width:100%;aspect-ratio:16/9;cursor:zoom-in;overflow:hidden;background:#0c1313}
+#open img{display:block;width:100%;height:100%;object-fit:contain}
+#open span{position:absolute;bottom:12px;right:14px;color:var(--ink);background:var(--cream);padding:9px 13px;border-radius:2px;font-size:15px;opacity:0}
+#open:hover span,#open:focus-visible span{opacity:1}
+aside{display:flex;flex-direction:column;justify-content:space-between;gap:18px;padding:clamp(18px,2vw,42px)}
+.kicker{color:var(--blue)}
+h1{font:clamp(33px,3.08vw,60px)/.998 Display,sans-serif;margin:.36em 0 .42em;letter-spacing:-.01em}
+p{font-size:clamp(16px,1.2vw,22px);color:#e2e2d0;margin:0;max-width:60ch}
+aside .row{gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px}
+.paging{background:var(--gold);color:#1b2423;width:54px;height:42px;border-radius:2px;font:600 23px/1 Arial,sans-serif;letter-spacing:0}
+.paging:hover{background:var(--cream)}
+.compare{color:var(--blue);border:1px solid var(--blue);padding:10px 12px;font-size:16px;text-align:left;border-radius:2px}
+.compare:hover,.compare[aria-pressed=true]{background:var(--blue);color:var(--ink)}
+#before{margin-top:20px}
+#count{margin-right:auto;font:17px/1.1 Type,monospace;color:var(--cream)}
+.strip{display:flex;gap:12px;margin:17px 0 22px;overflow:auto;padding:5px 4px 10px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.thumb{position:relative;flex:1 0 clamp(104px,9vw,196px);aspect-ratio:16/9;opacity:.62;overflow:hidden}
+.thumb:hover,.thumb[aria-pressed=true]{opacity:1}
+.thumb[aria-pressed=true]{outline:2px solid var(--gold);outline-offset:2px}
+.thumb img{display:block;width:100%;height:100%}
+.thumb span{position:absolute;bottom:0;left:0;background:#0c1313c9;color:var(--cream);padding:4px 7px;font-size:14px}
+footer{flex-wrap:wrap;border-top:1px solid var(--line);padding:16px 0;color:#afc0b6;font-size:15px}
+footer .row{flex-wrap:wrap}
+dialog{margin:auto;background:#080d0e;color:var(--cream);border:0;padding:0;max-width:98vw;max-height:99vh}
+dialog::backdrop{background:#040505ed}
+dialog img{display:block;object-fit:contain;width:min(97vw,calc((100dvh - 75px)*16/9));max-height:calc(100dvh - 75px);cursor:zoom-out}
+dialog .row{padding:8px 12px;flex-wrap:wrap}
+dialog strong{margin-right:auto;font:22px/1 Display,sans-serif}
+.close{padding:9px}
+@media(max-width:980px){
+main{display:block}
+aside{display:grid;grid-template-columns:1fr auto;align-items:start}
+aside .row{padding:0;border:0}#count{width:100%;text-align:center}
+header .row span{display:none}
+h1{margin:.2em 0 .34em}
+}
+@media(max-width:690px){
+body{padding:10px 14px 18px}
+header{flex-wrap:wrap;gap:3px;padding-bottom:10px}header a{font-size:15px}
+nav{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 8px;margin:9px 0 14px}
+nav button{font-size:16px;padding:9px 0;text-align:left}
+aside{display:flex;padding:16px;gap:12px}
+aside .row{width:100%}#count{width:auto}
+.strip{margin:9px 0}
+dialog .row{padding:8px;gap:7px}
+dialog strong{font-size:17px;width:100%}
+dialog img{max-height:calc(100dvh - 130px)}
+dialog .compare{font-size:14px;padding:9px 7px}
+dialog .paging{width:38px}
+footer{gap:9px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="row"><div class="brand">Thunder Alley ’69</div><span>California &nbsp; / &nbsp; 1969</span></div>
+<a id="photos" href="./Model%20review.html#f100">Compare the cars with photos ↗</a>
+</header>
+<nav id="chapters" aria-label="Choose a chapter"></nav>
+<main>
+<button id="open" aria-label="Enlarge screenshot"><img id="mainPhoto" alt="" width="1600" height="900"><span>Enlarge ↗</span></button>
+<aside>
+<div aria-live="polite" aria-atomic="true"><div class="kicker" id="chapter"></div><h1 id="heading"></h1><p id="note"></p><button id="before" class="compare" aria-pressed="false" hidden>Show earlier framing</button></div>
+<div class="row">
+<span id="count"></span>
+<button class="paging prev" aria-label="Previous screenshot">←</button>
+<button class="paging next" aria-label="Next screenshot">→</button>
+</div>
+</aside>
+</main>
+<div id="strip" class="strip" role="group" aria-label="Screenshots in this chapter"></div>
+<footer>
+<div>Select a screenshot to enlarge it. Use ← and → to browse.</div>
+<div class="row"><a href="./Driver's%20handbook.md">Driver’s handbook</a><a href="./Research.md">Research</a></div>
+</footer>
+<dialog id="zoom" aria-label="Enlarged screenshot">
+<img id="large" alt="">
+<div class="row"><strong id="caption"></strong><button class="compare" aria-pressed="false" hidden>Show earlier framing</button><button class="paging prev" aria-label="Previous screenshot">←</button><button class="paging next" aria-label="Next screenshot">→</button><button class="close" id="close">Close</button></div>
+</dialog>
+<script>
+const shots=/* SHOTS */[], by=id=>document.getElementById(id), num=n=>String(n).padStart(2,'0')
+const groups=[...new Set(shots.map(s=>s.group))],dialog=by('zoom')
+let index=0,previous='',earlier=false
+groups.forEach(name=>{
+ const b=document.createElement('button')
+ b.textContent=name
+ b.onclick=()=>show(shots.findIndex(s=>s.group===name))
+ by('chapters').append(b)
+})
+function thumbs(group){
+ const strip=by('strip')
+ strip.replaceChildren()
+ shots.forEach((s,i)=>{
+  if(s.group!==group)return
+  const b=document.createElement('button'),im=new Image(),n=document.createElement('span')
+  b.className='thumb'
+  b.dataset.index=i
+  b.title=s.title
+  b.setAttribute('aria-label',s.title)
+  b.onclick=()=>show(i)
+  im.alt=''
+  im.src=s.src
+  n.textContent=num(i+1)
+  b.append(im,n)
+  strip.append(b)
+ })
+}
+function compare(){
+ const s=shots[index]
+ earlier=!!(s.old&&earlier)
+ const label=earlier?s.alternate:s.current
+ const next=earlier?s.current:s.alternate
+ document.querySelectorAll('.compare').forEach(button=>{
+  button.hidden=!s.old
+  button.setAttribute('aria-pressed',String(earlier))
+  button.textContent=next?'Show '+next.toLowerCase():earlier?'Show current framing':'Show earlier framing'
+ })
+ by('chapter').textContent=label?s.group+'  /  '+label:earlier?'Earlier build  /  1280 × 720':s.group
+ by('note').textContent=earlier&&!label?'The old braces ran past the top of the wall and crossed the signs and oil shelf. Switch to the current framing to check the same camera angle.':s.note
+ by('mainPhoto').src=earlier?s.old:s.src
+ by('mainPhoto').alt=(label?label+' • ':earlier?'Earlier framing • ':'')+s.title
+ if(dialog.open)full()
+}
+document.querySelectorAll('.compare').forEach(button=>button.onclick=()=>{earlier=!earlier;compare()})
+function full(){
+ by('caption').textContent=by('mainPhoto').alt
+ by('large').src=by('mainPhoto').src
+ by('large').alt=by('mainPhoto').alt
+}
+function show(i){
+ index=(i+shots.length)%shots.length
+ const s=shots[index]
+ earlier=false
+ compare()
+ by('photos').hash=s.model
+ by('heading').textContent=s.title
+ by('count').textContent=num(index+1)+' / '+shots.length
+ if(previous!==s.group){
+  thumbs(s.group)
+  previous=s.group
+ }
+ Array.from(by('chapters').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(groups[i]===s.group)))
+ const strip=by('strip')
+ Array.from(strip.children).forEach(b=>{
+  const on=Number(b.dataset.index)===index
+  b.setAttribute('aria-pressed',String(on))
+  if(on){
+   const frame=strip.getBoundingClientRect(),box=b.getBoundingClientRect()
+   if(box.right>frame.right||box.left<frame.left)
+    strip.scrollLeft+=box.left-frame.left-(frame.width-box.width)/2
+  }
+ })
+ if(location.hash.slice(1)!==s.id)history.replaceState(null,'','#'+s.id)
+}
+function start(){show(Math.max(0,shots.findIndex(s=>s.id===location.hash.slice(1))))}
+document.querySelectorAll('.prev').forEach(b=>b.onclick=()=>show(index-1))
+document.querySelectorAll('.next').forEach(b=>b.onclick=()=>show(index+1))
+by('open').onclick=()=>{full();dialog.showModal()}
+by('large').onclick=by('close').onclick=()=>dialog.close()
+dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
+window.addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey)return
+ if(e.key.toLowerCase()==='b'&&shots[index].old&&!e.repeat){e.preventDefault();earlier=!earlier;compare()}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+  e.preventDefault()
+  show(index+(e.key==='ArrowLeft'?-1:1))
+ }
+})
+window.addEventListener('hashchange',start)
+start()
+</script>
+</body>
+</html>

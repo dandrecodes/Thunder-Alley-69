@@ -1,2 +1,12 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+*.bin binary
+*.blend binary
+*.glb binary
+*.hdr binary
+*.jpg binary
+*.mp3 binary
+*.png binary
+*.ttf binary
+*.wav binary
+*.zip binary

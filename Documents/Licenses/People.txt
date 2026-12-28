@@ -1,0 +1,22 @@
+MakeHuman stock characters
+-------------------------
+
+The driver and spectators use the MakeHuman Community base mesh, adult
+body targets, default skeleton and joint weights, and system assets.
+These assets were released under the CC0 1.0 Universal dedication.
+
+https://static.makehumancommunity.org/about/license.html
+https://creativecommons.org/publicdomain/zero/1.0/
+https://github.com/makehumancommunity/makehuman/tree/master/makehuman/data
+https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+
+The source files credit Manuel Bastioni, Data Collection AB, Joel Palmius,
+Jonas Hauquier and the MakeHuman community. The selected system assets
+include the young adult skin textures, high-poly eyes, brown eye material,
+eyebrow005, eyelashes01, short02, short04, ponytail01, shoes01,
+male_casualsuit01, male_casualsuit06 and female_casualsuit01.
+
+Thunder Alley ’69 adapts the stock models for seated driving, a two-handed
+grip, trackside spectators and animated visitors at the drive-in. The
+project includes the selected CC0 data and its own Blender build scripts.
+No MakeHuman software is bundled.

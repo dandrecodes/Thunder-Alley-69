@@ -1,0 +1,47 @@
+Replace a sound in Thunder Alley '69
+
+1. Close the game. Back up the WAV file you want to replace.
+2. Export your sound as a 16-bit PCM WAV, mono or stereo, at 44.1 or 48 kHz.
+3. Give it the exact filename below and replace the file in this folder.
+4. Restart the game. Try the action and adjust Effects volume in Settings.
+
+For a quick test, replace CarDoorClose.wav. Press V on the title screen to
+enter the showroom. Press D to open a door and D again to close it.
+
+Trim silence from the start of each effect. Files ending in Loop.wav
+repeat. Give them seamless ends. The game loads the files into
+memory at startup, so keep them short. A missing file silences that effect.
+The engine synthesizer and radio use separate audio sources.
+
+Menus and workshop
+
+MenuButtonClick.wav       Select a control without a more specific sound.
+NewspaperPageTurn.wav     Open the Ledger or turn a page.
+CashRegisterBell.wav      Pay or collect money through a menu.
+TuningKnobClick.wav       Adjust a tune-up setting.
+SocketWrenchRatchet.wav   Turn a fastener.
+MetalPartClunk.wav        Move a part during a repair.
+YardStepLeft.wav          Left boot on the wrecking yard gravel.
+YardStepRight.wav         Right boot on the wrecking yard gravel.
+NeonBuzzLoop.wav          Transformer hum near the Alameda sign. Use mono.
+
+Vehicle
+
+CarDoorOpen.wav           Open either door.
+CarDoorClose.wav          Close either door.
+HoodLatchOpen.wav         Release the hood latch.
+HoodSlam.wav              Close the hood.
+TrunkLatchOpen.wav        Open the trunk, hatch or tailgate.
+TrunkSlam.wav             Close the trunk, hatch or tailgate.
+
+Racing and weather
+
+CountdownLightClick.wav   Each amber light. Keep this under half a second.
+GreenLightBeep.wav        Your green light.
+GearShift.wav             Shift up or down.
+MissedShiftGrind.wav      Miss a shift.
+TireSqueal.wav            Start spinning the tires.
+BarrierScrape.wav         Scrape the edge of the road.
+FinishFlag.wav            Cross the finish line.
+RainLoop.wav              Rain in the garage, yard, drive-in or on the road.
+RoadNoiseLoop.wav         Rolling tires and wind, louder as speed increases.

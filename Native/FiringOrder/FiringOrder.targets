@@ -1,0 +1,20 @@
+<Project>
+  <PropertyGroup>
+    <_EngineLibrary Condition="$([MSBuild]::IsOSPlatform('Windows'))">BellflowerEngine.dll</_EngineLibrary>
+    <_EngineLibrary Condition="$([MSBuild]::IsOSPlatform('Linux'))">libBellflowerEngine.so</_EngineLibrary>
+    <_EngineLibrary Condition="$([MSBuild]::IsOSPlatform('OSX'))">libBellflowerEngine.dylib</_EngineLibrary>
+    <_EngineDir>$(BaseIntermediateOutputPath)FiringOrder/$(Configuration)/</_EngineDir>
+    <_EngineOutput>$(_EngineDir)$(_EngineLibrary)</_EngineOutput>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="$(_EngineOutput)" Link="$(_EngineLibrary)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="$(MSBuildThisFileDirectory)../../Documents/Licenses/firing-order.txt" Link="Licenses/firing-order.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="BuildFiringOrder" BeforeTargets="PrepareForBuild" Condition="'$(DesignTimeBuild)' != 'true'"
+          Inputs="$(MSBuildThisFileDirectory)Bridge.cpp;$(MSBuildThisFileDirectory)V8Tone.h;$(MSBuildThisFileDirectory)WearAudio.h;$(MSBuildThisFileDirectory)vendor/firing-order.cpp;$(MSBuildThisFileDirectory)build.cmd;$(MSBuildThisFileFullPath)"
+          Outputs="$(_EngineOutput)">
+    <MakeDir Directories="$(_EngineDir)" />
+    <Exec Condition="$([MSBuild]::IsOSPlatform('Windows'))" Command="&quot;$(MSBuildThisFileDirectory)build.cmd&quot; &quot;$(_EngineOutput)&quot;" />
+    <Exec Condition="!$([MSBuild]::IsOSPlatform('Windows'))" Command="c++ -std=c++17 -O3 -fPIC -fvisibility=hidden -shared &quot;$(MSBuildThisFileDirectory)Bridge.cpp&quot; -o &quot;$(_EngineOutput)&quot;" />
+  </Target>
+</Project>

@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Model review · Thunder Alley ’69</title>
+<style>
+@font-face{font-family:Barlow;src:url('../Game/Assets/Fonts/Barlow-Medium.ttf');font-weight:500;font-display:swap}
+@font-face{font-family:Barlow;src:url('../Game/Assets/Fonts/Barlow-Bold.ttf');font-weight:700;font-display:swap}
+@font-face{font-family:Barlow;src:url('../Game/Assets/Fonts/BarlowCondensed-Bold.ttf');font-weight:800;font-display:swap}
+@font-face{font-family:Yellowtail;src:url('../Game/Assets/Fonts/Yellowtail-Regular.ttf');font-display:swap}
+:root{--gold:#f9b959;--cream:#f7efdf;--dim:#afbbb6;--line:#3a4746;--ground:#121d1f;--ink:#0b1416;--gutter:clamp(16px,3.6vw,80px);color-scheme:dark;color:var(--cream);background:var(--ground);font:500 17px/1.45 Barlow,Arial,sans-serif}
+*{box-sizing:border-box}
+body,h1,h2,p,figure{margin:0}
+body{max-width:2150px;margin:auto;padding:0 var(--gutter)}
+[hidden]{display:none!important}
+button,select{font:inherit;color:inherit;cursor:pointer;min-height:40px;background:none;border:0;border-radius:3px}
+button{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 14px;font-weight:700}
+button,select,a{transition:background-color .14s,color .14s,border-color .14s}
+button:hover,a:hover,select:hover{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+a{color:#d6dfda;text-underline-offset:4px;text-decoration-thickness:1px}
+svg{height:20px;width:20px;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;fill:none;flex:none}
+.wrap,header,.picker,.tabs,.tools,.compare,.title,.specs,.section,.bar,footer,.zoomnav,figcaption{display:flex;align-items:center}
+header,.title,.compare,.bar,footer,figcaption{justify-content:space-between}
+header{padding:17px 0;border-bottom:1px solid var(--line);gap:15px}
+.logo{font:38px/1.15 Yellowtail,cursive;color:var(--gold);white-space:nowrap;transform:rotate(-2deg);display:inline-block}
+.sub{border-left:1px solid var(--line);padding:4px 0 4px 22px;margin-left:23px}
+.tag,.sub,figcaption span,.specs dt,footer b{font:700 12px/1.3 Barlow,sans-serif;letter-spacing:.135em;text-transform:uppercase;color:var(--dim)}
+.picker{gap:6px}
+#number{font-variant-numeric:tabular-nums;letter-spacing:.08em;margin-right:14px;color:var(--dim);white-space:nowrap;font-size:14px}
+select,.square,.outline{border:1px solid #566362;background-color:var(--ground)}
+select{padding:0 33px 0 12px;font-size:16px;max-width:100%;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23f7efdf' stroke-width='1.7'%3E%3Cpath d='M4 7l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-size:17px;background-position:right 10px center;appearance:none}
+#pick{width:min(36vw,393px)}
+option{color:var(--cream);background:var(--ground)}
+.square{width:42px;padding:0}
+.square:hover,.outline:hover,select:hover{border-color:var(--gold)}
+.title{gap:16px;margin:21px 0 17px}
+h1{font:800 clamp(36px,4.35vw,82px)/1.04 Barlow,sans-serif;letter-spacing:-.018em}
+.specs{gap:clamp(14px,2.45vw,39px);margin:0;padding:6px 0 0;white-space:nowrap}
+.specs dt{font-size:11px;letter-spacing:.1em}
+.specs dd{margin:4px 0 0;font-size:19px;font-variant-numeric:tabular-nums}
+.compare{gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.tabs{gap:4px}
+.tabs button{color:#c6d0cb}
+.tabs button:hover{background:#253638;color:var(--cream)}
+.tabs button[aria-pressed=true]{background:var(--gold);color:#202320}
+.tools{gap:9px}
+.tools label{font-size:15px;color:var(--dim);margin-right:3px}
+.outline{font-size:16px;font-weight:500}
+.outline[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+#pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,1.6vw,28px)}
+figcaption{min-height:43px;gap:10px;flex-wrap:wrap;padding:8px 0}
+figcaption span{display:flex;align-items:center;gap:9px;font-size:13px;letter-spacing:.11em;color:var(--cream)}
+figcaption span:before{content:'';width:18px;height:2px;background:var(--gold)}
+figcaption a,#source{font-size:14px;overflow-wrap:anywhere}
+figcaption em{font-style:normal;color:var(--dim);font-size:14px}
+.photo{width:100%;padding:0;position:relative;display:block;aspect-ratio:16/9;border-radius:0;overflow:hidden;cursor:zoom-in;background:var(--ink)}
+.photo img{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+.photo svg{position:absolute;bottom:11px;right:11px;background:#0b1315bd;color:white;width:35px;height:35px;padding:7px;border-radius:3px;opacity:.84}
+.photo:hover svg{opacity:1;background:var(--ink);color:var(--gold)}
+.fresh{animation:focusIn .23s ease-out}
+@keyframes focusIn{from{opacity:.5}to{opacity:1}}
+#profiles{width:min(100%,1100px,119vh);margin:auto}
+#stage{--split:45%;position:relative;isolation:isolate;aspect-ratio:16/9;width:100%;overflow:hidden;background:var(--ink)}
+#stage.aligned{aspect-ratio:2.14}
+#stage:focus-within{outline:2px solid var(--gold);outline-offset:2px}
+#stage img{position:absolute;max-width:none;pointer-events:none;user-select:none;height:auto}
+#overlay{position:absolute;inset:0;overflow:hidden;background:var(--ink);clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#handle{position:absolute;top:0;bottom:0;left:var(--split);background:var(--cream);width:2px;transform:translateX(-1px);box-shadow:0 0 5px #13171a80}
+#handle svg{position:absolute;width:40px;height:40px;left:50%;top:49%;transform:translate(-50%,-50%);padding:9px;background:var(--gold);border-radius:50%;color:#151e20;stroke-width:2.25}
+#divide{position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:ew-resize;opacity:0;touch-action:pan-y}
+#help{font-size:15px;color:var(--dim);margin:10px 0}
+#legend{margin-right:auto}
+#hubmarks{position:absolute;inset:0;pointer-events:none}
+#hubmarks i{position:absolute;height:13px;width:13px;transform:translate(-50%,-50%);border:2px solid #fcf1dc;border-radius:50%;box-shadow:0 0 0 1px #0a1517,inset 0 0 0 1px #0a1517}
+#hubmarks i:after{content:'';position:absolute;height:3px;width:3px;inset:3px;background:var(--gold);border-radius:50%}
+.note{display:grid;grid-template-columns:auto 1fr;gap:24px;padding:17px 0 21px;align-items:baseline}
+.note h2,.bar h2{font:800 24px/1.12 Barlow,sans-serif}
+.note p{max-width:1070px;font-size:17px;color:#d7dfda}
+.note a{display:inline-block;margin-left:9px;font-size:15px}
+.bar{gap:12px;flex-wrap:wrap;padding:13px 0;border-top:1px solid var(--line)}
+#sets{flex-wrap:wrap}
+#sets button{font-size:15px;min-height:34px;font-weight:500}
+#sets button[aria-pressed=true]{background:#283736;color:var(--gold)}
+#gallery{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:19px 15px}
+.thumb{display:block;min-width:0;text-align:left;padding:0;font-size:15px;font-weight:500}
+.thumb img{display:block;width:100%;aspect-ratio:16/9;background:var(--ink);object-fit:contain;margin-bottom:6px}
+.thumb:hover img{outline:2px solid var(--gold);outline-offset:1px}
+footer{color:var(--dim);gap:20px;align-items:flex-start;border-top:1px solid var(--line);padding:18px 0 32px;margin-top:22px;font-size:14px}
+footer p{max-width:920px}
+footer a{white-space:nowrap}
+footer b{font-size:12px;letter-spacing:.05em;color:var(--cream)}
+#zoom{background:#0b1315;padding:0;border:0;max-width:96vw;width:fit-content;max-height:96vh;color:var(--cream);overflow:hidden}
+#zoom::backdrop{background:#020809e8}
+#zoom img{display:block;width:auto;height:auto;max-width:96vw;max-height:calc(96vh - 62px);object-fit:contain;margin:auto}
+.zoomnav{gap:8px;padding:8px}
+#caption{flex:1;padding:0 8px;line-height:1.1}
+#zoom a{font-size:14px}
+#zoom .square{border:0;flex:none}
+#zoom[open]{animation:focusIn .16s ease-out}
+@media(min-width:1660px){#gallery{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:1110px){
+.sub{display:none}.specs{gap:19px}.specs div:nth-child(2),.specs div:nth-child(3){display:none}
+#pick{width:min(45vw,385px)}#gallery{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:810px){
+header{padding:15px 0;flex-wrap:wrap;gap:14px}.picker{display:grid;grid-template-columns:42px minmax(0,1fr) 42px;width:100%}
+#number{position:absolute;right:var(--gutter);top:24px;margin:0}#pick{width:100%}.logo{font-size:32px}
+.title{margin:14px 0}.specs{font-size:15px;gap:12px}.specs dd{font-size:15px;margin:0}
+.compare{flex-wrap:wrap}.tools{width:100%;gap:7px}.tools select{flex:1;min-width:0}
+#buttons{width:100%}#buttons button{flex:1;padding:0 9px}.compare{gap:9px}
+#pair{grid-template-columns:1fr;gap:4px}figcaption{min-height:38px}
+.note{grid-template-columns:1fr;gap:6px;padding:16px 0}.note p{font-size:16px}
+#gallery{grid-template-columns:repeat(3,minmax(0,1fr))}footer,.bar{flex-direction:column;align-items:stretch}
+#sets{gap:3px}#sets button{padding:0 9px}.thumb{font-size:14px}
+#profiles{width:100%}.photo svg{width:30px;height:30px}}
+@media(max-width:580px){
+.title{flex-direction:column;align-items:start;gap:9px}
+.specs{gap:14px;padding:0;flex-wrap:wrap}.specs div{display:flex;align-items:baseline;gap:6px}
+.specs div:nth-child(2),.specs div:nth-child(3){display:none}.specs dt{font-size:10px}
+h1{font-size:33px}.tools label{display:none}.tools button{padding:0 9px}.tools select{font-size:15px}
+#gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}
+figcaption a,#source,figcaption em{font-size:12px}figcaption span{font-size:12px}
+#profiles figcaption{gap:7px}#profiles figcaption span:before{display:none}#profiles figcaption span{letter-spacing:.035em}
+#handle svg{width:32px;height:32px;padding:7px}
+#caption{font-size:14px;padding:0}#zoom img{max-height:calc(96vh - 80px)}
+.zoomnav{gap:4px}#zoom .square{width:35px}.bar{gap:8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute;width:0;height:0">
+ <symbol id="arrow-left" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+ <symbol id="arrow-right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+ <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+ <symbol id="wipe" viewBox="0 0 24 24"><path d="M12 2v20M9 5H3v14h6m6 0h6V5h-6M7 10l-2 2 2 2m10-4 2 2-2 2"/></symbol>
+</svg>
+<header>
+ <div class="wrap"><span class="logo">Thunder Alley ’69</span><span class="sub">Model review</span></div>
+ <nav class="picker" aria-label="Vehicle">
+  <span id="number"></span>
+  <button class="square" id="prev" aria-label="Previous car" title="Previous car (←)"><svg aria-hidden="true"><use href="#arrow-left"/></svg></button>
+  <select id="pick" aria-label="Choose a vehicle"></select>
+  <button class="square" id="next" aria-label="Next car" title="Next car (→)"><svg aria-hidden="true"><use href="#arrow-right"/></svg></button>
+ </nav>
+</header>
+<main>
+ <div class="title">
+  <h1 id="title" aria-live="polite"></h1>
+  <dl class="specs" aria-label="Model dimensions in inches">
+   <div><dt>Length</dt><dd id="length"></dd></div>
+   <div><dt>Width</dt><dd id="width"></dd></div>
+   <div><dt>Height</dt><dd id="height"></dd></div>
+   <div><dt>Wheelbase</dt><dd id="base"></dd></div>
+  </dl>
+ </div>
+ <section aria-label="Compare bodywork">
+  <div class="compare">
+   <div class="tabs" id="buttons" role="group" aria-label="Camera angle">
+    <button data-view="front" title="Front (1)">Front</button>
+    <button data-view="side" title="Side (2)">Side</button>
+    <button data-view="rear" title="Rear (3)">Rear</button>
+    <button data-view="nose" hidden>Grille</button>
+    <button data-view="cockpit" hidden>Cab</button>
+   </div>
+   <div class="tools">
+    <label for="mode">Compare with</label>
+    <select id="mode" aria-label="Compare with">
+     <option value="refs">Reference photo</option><option value="prior">Before this update</option>
+     <option value="before">Earlier model</option>
+     <option value="archive">Archive model</option>
+    </select>
+    <button id="align" class="outline" aria-controls="profiles" aria-pressed="false"><svg aria-hidden="true"><use href="#wipe"/></svg><span>Align profiles</span></button>
+   </div>
+  </div>
+  <div id="pair">
+   <figure>
+    <figcaption><span id="ref">Reference photo</span><a id="source" target="_blank" rel="noopener"></a></figcaption>
+    <button class="photo" id="viewPhoto"><img id="photo" alt=""><svg aria-hidden="true"><use href="#expand"/></svg></button>
+   </figure>
+   <figure>
+    <figcaption><span>Current model</span><em id="camera"></em></figcaption>
+    <button class="photo" id="viewRender"><img id="render" alt=""><svg aria-hidden="true"><use href="#expand"/></svg></button>
+   </figure>
+  </div>
+  <div id="profiles" hidden>
+   <figcaption><span id="legend"></span><a id="overlaySource" target="_blank" rel="noopener"></a><span>Current model</span></figcaption>
+   <div id="stage">
+    <img id="now" alt="">
+    <div id="overlay"><img id="then" alt=""></div>
+    <div id="hubmarks" hidden><i></i><i></i></div>
+    <div id="handle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6"/></svg></div>
+    <input type="range" min="0" max="100" value="45" id="divide" aria-label="Amount of the comparison image to show" aria-describedby="help">
+   </div>
+   <p id="help"></p>
+  </div>
+ </section>
+ <section class="note">
+  <h2>Body details</h2>
+  <p><span id="notes"></span><a id="tech" target="_blank" rel="noopener" hidden></a></p>
+ </section>
+ <section aria-label="Additional views">
+  <div class="bar">
+   <h2>Inspect the car</h2>
+   <div id="sets" class="tabs" role="group" aria-label="Detail views"></div>
+  </div>
+  <div id="gallery"></div>
+ </section>
+</main>
+<footer>
+ <p><b>Review controls</b> &nbsp;Use ← or → to change cars and 1, 2 or 3 to change angles. Select an image to enlarge it. Photos show individual cars, including restorations. Perspective, ride height and options vary. Dimensions come from the game. All reference images stay outside the game.</p>
+ <a href="./Showroom.html">Game screenshots ↗</a>
+</footer>
+<dialog id="zoom" aria-labelledby="caption">
+ <img id="full" alt="">
+ <div class="zoomnav">
+  <button class="square" id="zoomPrev" aria-label="Previous image"><svg aria-hidden="true"><use href="#arrow-left"/></svg></button>
+  <button class="square" id="zoomNext" aria-label="Next image"><svg aria-hidden="true"><use href="#arrow-right"/></svg></button>
+  <span id="caption" aria-live="polite"></span><a id="zoomLink" target="_blank" rel="noopener">Source ↗</a>
+  <button class="square" id="close" aria-label="Close image" title="Close (Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+ </div>
+</dialog>
+<script>
+const cars=/* DATA */[], by=id=>document.getElementById(id)
+const groups={
+  'Body':['front','side','rear','headon','back','face','tails','nose','wheel','windshield','quarter','arch','headlight','sail','rocker','filler'],
+  'Open panels':['open','passenger','lids','ajar','well','quarter-l','quarter-l-open','quarter-r','quarter-r-open'],
+  'Windows':['screen','vent-l','vent-l-open','vent-r','vent-r-open','backlight','window-l','window-l-open','window-r','window-r-open'],
+  'Lights':['headlamps','running','brakes','lamp-r','lamp-l-open'],
+  'Interior & engine':['cockpit','seat','dash','card-l','card-r','dials','radio','motor','cowl','belt','pulley','blower-belt','fan'],
+  'Underbody':['stock-under','stock-flange','stock-floor'],
+  'Paint & trim':['stripe','doorpaint','tailband','twins','scoop'],
+  'Photos':[]
+}
+const names={
+  front:'Front three-quarter',side:'Side profile',rear:'Rear three-quarter',face:'Front corner',
+  headon:'Front view',back:'Rear view',tails:'Rear corner',nose:'Grille',cockpit:'Dashboard',
+  wheel:'Wheel and arch',open:'Driver’s door',passenger:'Passenger door',lids:'Hood and rear panel',
+  headlamps:'Headlights',running:'Taillights',brakes:'Brake lights',motor:'Engine bay',
+  cowl:'Cowl and hood',well:'Cargo area',seat:'Cabin',stripe:'Side trim',ajar:'Trim with door open',
+  doorpaint:'Door lettering',tailband:'Rear stripe',twins:'Hood stripes',scoop:'Hood scoop',
+  windshield:'Windshield',quarter:'Rear quarter',arch:'Wheel opening',headlight:'Headlight',
+  sail:'Roof pillar',rocker:'Sill',filler:'Fuel filler',detail:'Rear lamp detail',
+  'quarter-l':'Left quarter window','quarter-l-open':'Left window with door open',
+  'quarter-r':'Right quarter window','quarter-r-open':'Right window with door open',
+  screen:'Windshield','vent-l':'Left front window','vent-l-open':'Left front with door open',
+  'vent-r':'Right front window','vent-r-open':'Right front with door open',
+  'window-l':'Left rear side','window-l-open':'Left rear with door open',
+  'window-r':'Right rear side','window-r-open':'Right rear with door open',backlight:'Rear window',
+  'lamp-r':'Right taillight','lamp-l-open':'Left taillight with rear panel open',
+  dash:'Full dashboard','card-l':'Driver’s door panel','card-r':'Passenger door panel',
+  dials:'Instruments',radio:'Radio',door:'Door panel',alternate:'Second front view',
+  belt:'Accessory belt',pulley:'Generator pulley','blower-belt':'Supercharger belt',fan:'Fan clearance',
+  'stock-under':'Underbody','stock-flange':'Exhaust flanges','stock-floor':'Floor and transmission'
+}
+const modes={refs:'Reference photo',prior:'Before this update',before:'Earlier model',archive:'Archive model'}
+const angles=Array.from(document.querySelectorAll('#buttons button'))
+let index=0, view='front', mode='refs', group='Body', overlay=false, pair=[], fullSet=[], current=0
+const car=()=>cars[index]
+cars.forEach((c,n)=>by('pick').add(new Option(c.name,n)))
+for(const key of Object.keys(groups)){
+  const b=document.createElement('button')
+  b.textContent=key
+  b.onclick=()=>{group=key; gallery()}
+  by('sets').append(b)
+}
+function loadLocation(){
+  const [key,angle,...flags]=location.hash.slice(1).split('-')
+  index=cars.findIndex(c=>c.key===key)
+  if(index<0)index=cars.findIndex(c=>c.key==='mustang')
+  view=angle==='profile'?'side':angles.some(b=>b.dataset.view===angle)?angle:key==='f100'?'side':'front'
+  mode=flags.find(flag=>Object.hasOwn(modes,flag))||'refs'
+  overlay=angle==='profile'||flags.includes('slide')
+  draw()
+}
+function saveLocation(){
+  const suffix=overlay&&view==='side'&&mode==='refs'?'profile':view+(mode==='refs'?'':'-'+mode)+(overlay?'-slide':'')
+  const hash='#'+car().key+'-'+suffix
+  if(location.hash!==hash){
+    try{history.replaceState(null,'',hash)}catch{location.replace(hash)}
+  }
+}
+function sourceLink(el,photo,label){
+  el.hidden=!photo
+  if(!photo){el.removeAttribute('href');return}
+  el.href=photo.url
+  el.textContent=(label||photo.site)+' ↗'
+}
+function updateImage(el,item){
+  el.alt=item.label
+  if(el.getAttribute('src')!==item.src){
+    el.src=item.src
+    el.classList.remove('fresh')
+    requestAnimationFrame(()=>el.classList.add('fresh'))
+  }
+}
+function gallery(){
+  const c=car(), photos=group==='Photos'
+  const items=photos?Object.entries(c.refs).map(([key,r])=>({
+    src:r.image,label:({front:'Front',side:'Side profile',rear:'Rear',open:'Cargo area'}[key]||names[key]||key),source:r
+  })):groups[group].filter(k=>c.views[k]).map(k=>({src:c.views[k],label:names[k]}))
+  for(const b of by('sets').children){
+    b.hidden=b.textContent!=='Photos'&&!groups[b.textContent].some(k=>c.views[k])
+    b.setAttribute('aria-pressed',String(b.textContent===group))
+  }
+  if(!items.length){group='Body';gallery();return}
+  by('gallery').replaceChildren(...items.map((item,n)=>{
+    const b=document.createElement('button'),img=document.createElement('img')
+    b.className='thumb'
+    img.alt=''
+    img.src=item.src
+    img.loading='lazy'
+    b.append(img,item.label)
+    b.onclick=()=>zoom(items,n)
+    return b
+  }))
+}
+// Register each photograph with a rigid rotation, translation and uniform
+// scale about the front hub. Mirror only a right-facing reference layer.
+function register(el,item,coords,x0,cy,span){
+  const [w,h,fx,fy,rx,ry]=coords
+  const scale=span/Math.hypot(rx-fx,ry-fy)
+  const sign=fx<rx?1:-1
+  el.removeAttribute('style')
+  el.style.width=100*scale*w+'%'
+  el.style.left=100*(x0-fx*scale)+'%'
+  el.style.top=100*(cy-fy*scale*2.14)+'%'
+  el.style.transformOrigin=100*fx/w+'% '+100*fy/h+'%'
+  el.style.transform='rotate('+(-Math.atan2(ry-fy,Math.abs(rx-fx)))+'rad) scaleX('+sign+')'
+  updateImage(el,item)
+}
+function profiles(c,reference){
+  by('pair').hidden=overlay
+  by('profiles').hidden=!overlay
+  by('align').setAttribute('aria-pressed',String(overlay))
+  by('align').querySelector('span').textContent=overlay?'Side by side':mode==='refs'?'Align profiles':'Slide to compare'
+  if(!overlay)return
+  by('legend').textContent=modes[mode]
+  sourceLink(by('overlaySource'),reference,'Photo source')
+  const profile=view==='side'&&mode!=='before'
+  by('stage').classList.toggle('aligned',profile)
+  const hubs=by('hubmarks')
+  hubs.hidden=!profile
+  let hint='Drag the divider or use the arrow keys.'
+  if(profile){
+    const [length,,,base,overhang]=c.dims
+    const fraction=.886
+    const span=fraction*base/length
+    const x0=(1-fraction)*.5+fraction*overhang/length
+    const cy=(c.key==='pickup'||c.key==='f100') ? .739 : .707
+    const left=mode==='archive'?[960,540,219,372,713,372]:c.hubs.slice(0,6)
+    register(by('then'),pair[0],left,x0,cy,span)
+    register(by('now'),pair[1],c.hubs.slice(6),x0,cy,span)
+    Array.from(hubs.children).forEach((mark,n)=>{
+      mark.style.left=(x0+span*n)*100+'%'
+      mark.style.top=cy*100+'%'
+    })
+    hint+=' The two wheel centers set the scale and angle. Perspective and ride height can still differ.'
+    if(left[2]>left[4])hint+=' This view flips the photo to face left.'
+  }else{
+    for(const [i,id] of ['then','now'].entries()){
+      const img=by(id)
+      img.removeAttribute('style')
+      img.style.cssText='inset:0;width:100%;height:100%;object-fit:contain'
+      updateImage(img,pair[i])
+    }
+    if(mode==='before'||mode==='prior')hint+=' Both renders use the same camera.'
+    else hint+=' Camera angles vary in the archive.'
+  }
+  by('help').textContent=hint
+}
+function draw(){
+  const c=car()
+  if(!c.refs[view]||!c.views[view])view='front'
+  if(!c[mode][view])mode='refs'
+  if(mode==='refs'&&view!=='side')overlay=false
+  if(mode==='archive'&&c.key!=='f100'&&view==='side')overlay=false
+  const reference=mode==='refs'?c.refs[view]:null
+  const angle=mode==='prior'?(view==='front'?'headon':'back'):
+    reference&&c.views[c.cams[view]]?c.cams[view]:view
+  const title=c.name
+  by('title').textContent=title
+  document.title=title+' · Thunder Alley ’69'
+  by('number').textContent=String(index+1).padStart(2,'0')+' / '+cars.length
+  by('pick').value=index
+  by('notes').textContent=c.note+(['f85','tempest'].includes(c.key)?' The rear passenger doors stay closed in the game.':'')
+  ;['length','width','height','base'].forEach((key,n)=>by(key).textContent=c.dims[n]+' in')
+  sourceLink(by('tech'),c.link?{url:c.link[1]}:null,c.link?.[0])
+  for(const b of angles){
+    const a=b.dataset.view
+    b.hidden=!c.refs[a]||!c.views[a]
+    b.setAttribute('aria-pressed',String(view===a))
+  }
+  for(const opt of by('mode').options){
+    const show=!!c[opt.value][view]
+    opt.hidden=!show
+    opt.disabled=!show
+  }
+  by('mode').value=mode
+  by('align').hidden=mode==='archive'&&view==='side'&&c.key!=='f100'
+  by('ref').textContent=modes[mode]
+  by('viewPhoto').setAttribute('aria-label','Enlarge '+modes[mode].toLowerCase())
+  by('viewRender').setAttribute('aria-label','Enlarge current model')
+  sourceLink(by('source'),reference)
+  by('camera').textContent=names[angle]
+  pair=[
+    {label:modes[mode]+' · '+title,src:reference?.image||c[mode][view],source:reference},
+    {label:title+' · '+names[angle],src:c.views[angle]}
+  ]
+  updateImage(by('photo'),pair[0])
+  updateImage(by('render'),pair[1])
+  profiles(c,reference)
+  gallery()
+  saveLocation()
+}
+function placeZoom(n){
+  current=(n+fullSet.length)%fullSet.length
+  const item=fullSet[current]
+  updateImage(by('full'),item)
+  by('caption').textContent=(current+1)+' / '+fullSet.length+'   '+item.label
+  sourceLink(by('zoomLink'),item.source,'Source')
+}
+function zoom(list,n){
+  fullSet=list
+  placeZoom(n)
+  by('zoom').showModal()
+}
+function change(step){
+  index=(index+step+cars.length)%cars.length
+  draw()
+}
+function switchView(next){
+  if(view!==next){
+    view=next
+    if(mode==='refs')overlay=false
+  }
+  draw()
+}
+by('viewPhoto').onclick=()=>zoom(pair,0)
+by('viewRender').onclick=()=>zoom(pair,1)
+by('zoomPrev').onclick=()=>placeZoom(current-1)
+by('zoomNext').onclick=()=>placeZoom(current+1)
+by('close').onclick=()=>by('zoom').close()
+by('zoom').onclick=e=>{if(['zoom','full'].includes(e.target.id))by('zoom').close()}
+by('prev').onclick=()=>change(-1)
+by('next').onclick=()=>change(1)
+by('pick').onchange=e=>{index=+e.target.value;draw()}
+by('mode').onchange=e=>{mode=e.target.value;draw()}
+by('align').onclick=()=>{
+  if(mode==='refs')view='side'
+  overlay=!overlay
+  draw()
+}
+by('divide').oninput=e=>by('stage').style.setProperty('--split',e.target.value+'%')
+for(const b of angles)b.onclick=()=>switchView(b.dataset.view)
+document.addEventListener('keydown',e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||['SELECT','INPUT'].includes(e.target.tagName))return
+  const direction=e.key==='ArrowLeft'?-1:e.key==='ArrowRight'?1:0
+  if(by('zoom').open){
+    if(direction)placeZoom(current+direction)
+    return
+  }
+  if(direction)change(direction)
+  if(['1','2','3'].includes(e.key))switchView(['front','side','rear'][+e.key-1])
+})
+window.addEventListener('hashchange',loadLocation)
+loadLocation()
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+.godot/
+**/obj/
+**/bin/
+*.blend1
+*.blend2
+*.tmp
+__pycache__/
+Build/
+QA/
+*.user
+*.suo
+*.exp
+/.playwright-cli/
+/output/playwright/
+/Art/Trailer/Rebel Yell.mp3
