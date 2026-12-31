@@ -8,21 +8,23 @@ The game and its gameplay trailer were created using **OpenAI Astra 6.3**.
 
 **[Watch the full gameplay trailer on YouTube](https://youtu.be/aFEPfNfPfPQ)**
 
-[Play the Windows build](Build/Thunder%20Alley%2069/Thunder%20Alley%2069.exe) · [Driver’s handbook](Documents/Driver's%20handbook.md) · [Screenshots](Documents/Showroom.html) · [Compare the cars](Documents/Model%20review.html)
+[Play the Windows build](https://github.com/dandrecodes/Thunder-Alley-69/releases/tag/v0.1.0) · [Driver’s handbook](Documents/Driver%27s%20handbook.md) · [Screenshots](Documents/Screenshots.md) · [Compare the cars](Documents/Cars.md)
 
-[30-second cut](Build/Thunder%20Alley%2069%20-%2030%20Second%20Spot.mp4) · [Trailer cover](Build/Thunder%20Alley%2069%20-%20Trailer%20cover.jpg) · [Rebuild the trailer](Tools/Trailer/README.md)
+[Download the 30-second cut (MP4)](https://github.com/dandrecodes/Thunder-Alley-69/releases/download/v0.1.0/Thunder-Alley-69-30s.mp4) · [Trailer cover (JPG)](https://github.com/dandrecodes/Thunder-Alley-69/releases/download/v0.1.0/Thunder-Alley-69-cover.jpg) · [Rebuild the trailer](Tools/Trailer/README.md)
 
 [Title screen](Art/Screens/title.png)
 
 ## Play the preview
 
-Open `Build\Thunder Alley 69\Thunder Alley 69.exe` to play the latest build. Keep the entire directory together. The local build includes the .NET runtime, the native engine synthesizer and the game data. You don’t need to install Godot or Blender to play.
+1. Open the [Windows preview release](https://github.com/dandrecodes/Thunder-Alley-69/releases/tag/v0.1.0).
+2. Under **Assets**, download **Thunder-Alley-69-v0.1.0-Windows-x64.zip** and extract the entire ZIP.
+3. Open the **Thunder Alley 69** folder and run `Thunder Alley 69.exe`. Keep the files together.
 
-Create a portable ZIP only when requested. An existing ZIP can be older than the local build.
+The Windows x64 preview includes the .NET runtime, engine audio and game data. You don’t need to install Godot or Blender to play.
 
 Tutorials appear the first time you try something in each career. Choose **Got it** or press **Enter** or **Esc** to continue. Choose **I know what to do** to turn off tutorials across careers. In **Settings**, turn **Tutorials** back on to resume or choose **Replay tips** to start the tips over. **Driving hints** controls the launch and corner reminders separately.
 
-Press **V** at the title screen to inspect the 1956 Ford F-100 without changing a save. Press **2** for the profile or **C** for the cab. Drag to look around, scroll to zoom and press **H** to hide controls. Press **V** again to browse all 52 vehicles. The [F-100 comparison](Documents/Model%20review.html#f100-profile) lets you align the truck with a restoration photo or the earlier model.
+Press **V** at the title screen to inspect the 1956 Ford F-100 without changing a save. Press **2** for the profile or **C** for the cab. Drag to look around, scroll to zoom and press **H** to hide controls. Press **V** again to browse all 52 vehicles. [Compare the two F-100 profiles](Documents/Cars.md#f-100-profiles) side by side.
 
 Start with the ’55 Chevy if you want to try a tune-up and still have money for parts. In the garage, press **V** to visit the workbench and **A** or **D** to change walls. **B** opens the tools. **T** opens tuning. **M** opens the map. Try free practice at Harbor Dragway, then press **M** and **O** to meet Frank at the Orbit Drive-In. Press **E** to review the deal, **B** to negotiate the bet and course, or **N** to meet another driver. Hold **W** through the countdown for an assisted start. **C** switches the camera. **Esc** goes back or pauses.
 
@@ -30,13 +32,13 @@ Existing careers still load from the original folder. The Windows save is `%APPD
 
 ## Replace sound effects
 
-Close the game and replace a WAV in [the Sounds folder beside the executable](Build/Thunder%20Alley%2069/Sounds). Keep the filename and restart the game. Use 16-bit PCM at 44.1 or 48 kHz. The [sound list](Sounds/Read%20me.txt) describes when each effect plays and which sounds repeat.
+Close the game and replace a WAV in the `Sounds` folder beside the executable. Keep the filename and restart the game. Use 16-bit PCM at 44.1 or 48 kHz. The [sound list](Sounds/Read%20me.txt) describes when each effect plays and which sounds repeat.
 
-The Godot editor reads the project’s [Sounds folder](Sounds). A Windows build copies missing effects and keeps existing WAVs in the destination. To restore one effect, copy its original file from the project into the Windows folder.
+The Godot editor reads the project’s [Sounds folder](https://github.com/dandrecodes/Thunder-Alley-69/tree/main/Sounds). A Windows build copies missing effects and keeps existing WAVs in the destination. To restore one effect, copy its original file from the project into the Windows folder.
 
 ## What’s in this build
 
-- [Walk the wrecking yard](Documents/Driver's%20handbook.md#walk-the-wrecking-yard) is experimental. Press **M**, **Y**, then **W** from the garage. Follow the signs to six damaged cars, open a hood and unbolt parts. Check the price at Walt’s counter before you pay. The yard gets fresh cars when you sleep. [Watch a parts run](Build/Walk%20the%20yard.mp4) or [compare the two yard layouts](Documents/Showroom.html#yard).
+- [Walk the wrecking yard](Documents/Driver%27s%20handbook.md#walk-the-wrecking-yard) is experimental. Press **M**, **Y**, then **W** from the garage. Follow the signs to six damaged cars, open a hood and unbolt parts. Check the price at Walt’s counter before you pay. The yard gets fresh cars when you sleep. [Download the parts run video (MP4)](https://github.com/dandrecodes/Thunder-Alley-69/releases/download/v0.1.0/Walk-the-yard.mp4) or [compare the two yard layouts](Documents/Screenshots.md#wrecking-yard).
 
 - [Sixteen roadside shots](Documents/Travel.md) across six locations. Four cameras pan to follow your car as it approaches, races past and disappears over a crest. Listen in stereo, press Space to skip or turn off **Travel cinematics** in Settings.
 
@@ -45,11 +47,11 @@ The Godot editor reads the project’s [Sounds folder](Sounds). A Windows build 
 - Each career has its own two-page classifieds with 16 cars and 14 parts per edition. At least three opening cars fit the $725 budget. Inspect cars, negotiate prices and shop at the wrecking yard, weekend swap meets and speed shop. Other drivers also make private offers.
 - Press G in the garage or Ledger to advertise a car or shelf part. Negotiate with callers, then meet the driver who bought your car at the Orbit and race against your old build.
 - Guided wrenching with visible fasteners, component previews, paint and upholstery, a running tune-up screen and engine audio that responds to the build and microphone position.
-- [Burnout drag](Documents/Driver's%20handbook.md#run-a-burnout-drag) at Harbor Dragway. Press **M**, **1**, then **B**. Hold **W** or **RT** to spin the tires, lift in the green band and get back on the throttle for the start.
+- [Burnout drag](Documents/Driver%27s%20handbook.md#run-a-burnout-drag) at Harbor Dragway. Press **M**, **1**, then **B**. Hold **W** or **RT** to spin the tires, lift in the green band and get back on the throttle for the start.
 - Heads-up and bracket drags, street sprints, solo time trials and free practice on five courses. Recorded runs default to night. Press L on the entry screen before dark for a sunset start.
-- [Compare crash damage and repairs](Documents/Showroom.html#impact). Press **X** in the garage, select one of eight areas and press **Space** to preview the repair. Check damaged parts in **Tools**. Free practice clears new damage when you leave.
-- The [garage clock](Documents/Showroom.html#clock), diner and courses share a saved time. Each recorded run takes 15 minutes. Press Y in the garage to skip ahead, let parts cool or sleep until the next paper and buyer calls arrive. [Compare morning and night](Documents/Showroom.html#after-dark).
-- [Watch a rival pull alongside at the Orbit](QA/OrbitWindow/Drive-in.mp4). Press **I** to pop the hood, **W** to ask for a rev and **Esc** to return to your offer. Press **N** to pass. The driver says goodbye and pulls away before the next car arrives.
+- [Compare crash damage and repairs](Documents/Screenshots.md#crash-damage-and-repairs). Press **X** in the garage, select one of eight areas and press **Space** to preview the repair. Check damaged parts in **Tools**. Free practice clears new damage when you leave.
+- The [garage clock](Documents/Screenshots.md#garage-clock), diner and courses share a saved time. Each recorded run takes 15 minutes. Press Y in the garage to skip ahead, let parts cool or sleep until the next paper and buyer calls arrive. [Compare morning and night](Documents/Screenshots.md#morning-and-night).
+- At the Orbit, a rival pulls up beside your car. Press **I** to pop the hood, **W** to ask for a rev and **Esc** to return to your offer. Press **N** to pass. The driver says goodbye and pulls away before the next car arrives. [Download the drive-in clip (MP4)](https://github.com/dandrecodes/Thunder-Alley-69/releases/download/v0.1.0/Orbit-drive-in.mp4).
 - Press **L** at the Orbit to choose a driver. Three of 39 visiting racers join the regulars on each visit. Guest races pay cash and leave your club standings alone.
 - Race 12 club regulars, earn a shot at Vince in the Summer Invitational, and keep playing after the cup. Some regulars will race for pink slips.
 
@@ -84,7 +86,7 @@ Run `.\Tools\TestGame.ps1 -Name RenderHigh -Resolution 1600x900 -Checks '--bench
 
 ## Work on the models
 
-[Compare the driver's hands](Documents/Showroom.html#grip) or [rebuild and test the MakeHuman figures](Documents/Drivers.md).
+[Compare the driver's hands](Documents/Screenshots.md#hands-on-the-wheel) or [rebuild and test the MakeHuman figures](Documents/Drivers.md).
 
 The game loads GLBs from `Game\Assets`. The editable Blender files live in `Art\Blender\Models`. The Blender scripts are the source of the generated meshes. Save a separate copy of any hand edits before running a generator. It writes over the corresponding Blender files and GLBs. A normal game build leaves them alone.
 
@@ -118,11 +120,11 @@ python Tools/Showroom.py
 
 The game compares the career year with the model year for bodywork and the build year for each part. Scuffs and dirt can appear at any age. Worn steel can start to rust after four years. Rust reaches its full effect at 13 years. Fiberglass panels and parts with an unknown build year stay rust-free. A replacement part keeps its own age when you move it to another car.
 
-Open [Bodywork](Documents/Showroom.html#grille), [Wear](Documents/Showroom.html#older-steel) or [On the bench](Documents/Showroom.html#bench-block) to compare the same view at different stages. Press **B** or use the comparison button beside the photo.
+Open [Bodywork](Documents/Screenshots.md#bodywork), [Wear](Documents/Screenshots.md#paint-and-wear) or [On the bench](Documents/Screenshots.md#on-the-bench) to compare the same view at different stages. Select an image to see it at full size.
 
 For a side-by-side view, see [the Chevy grille and Charger rear window](Art/Review/bodywork-comparison.png) or [paint and engine wear](Art/Review/condition-comparison.png).
 
-The comparison sheet links to local reference photos in `QA` and cites their source pages. Keep those reference photos private. The Windows export only includes the game assets. The source links are in `Art\References\Sources.txt`. `Art\References` also holds the early concept images. The [screenshot gallery](Documents/Showroom.html) uses captures of the running game. The in-game showroom renders the cars in 3D. In the [service wall comparison](Documents/Showroom.html#shelf), select **Show earlier framing** or press **B** to compare the same angle before and after the repair.
+For the interactive comparisons, open `Documents/Model review.html` or `Documents/Showroom.html` locally from a copy of the repository. The model comparison sheet links to local reference photos in `QA` and cites their source pages. Keep those reference photos private. The Windows export only includes the game assets. The source links are in `Art\References\Sources.txt`. `Art\References` also holds the early concept images. The [screenshot gallery](Documents/Screenshots.md) uses captures of the running game. The in-game showroom renders the cars in 3D. The [service wall comparison](Documents/Screenshots.md#service-wall) shows the same angle before and after the repair.
 
 ## Find the code
 
@@ -144,4 +146,4 @@ Thunder Alley ’69 uses [Firing Order](https://github.com/Meenic/firing-order) 
 
 The project also uses Godot, .NET, Poly Haven materials and props, and fonts from Google Fonts. See [notices and source links](Documents/Licenses/Art.txt) and the files under `Documents/Licenses`. The game’s cars, workshop equipment and courses were built for this project. The illustrated paper, character and slip backgrounds use generated artwork.
 
-This preview is for local evaluation. No public release, brand license or rights clearance is implied.
+This preview is for local evaluation. No brand license or rights clearance is implied.

@@ -1,6 +1,6 @@
 # Thunder Alley ’69 trailer
 
-[Watch the full gameplay trailer on YouTube](https://youtu.be/aFEPfNfPfPQ) · [30-second cut](../../Build/Thunder%20Alley%2069%20-%2030%20Second%20Spot.mp4) · [Cover](../../Build/Thunder%20Alley%2069%20-%20Trailer%20cover.jpg)
+[Watch the full gameplay trailer on YouTube](https://youtu.be/aFEPfNfPfPQ) · [Download the 30-second cut (MP4)](https://github.com/dandrecodes/Thunder-Alley-69/releases/download/v0.1.0/Thunder-Alley-69-30s.mp4) · [Trailer cover (JPG)](https://github.com/dandrecodes/Thunder-Alley-69/releases/download/v0.1.0/Thunder-Alley-69-cover.jpg)
 
 The full cut runs for 66 seconds. The shorter cut opens with the burnout and goes straight to the night drive. Both use 1920 × 1080 video at 60 fps and stereo sound at 48 kHz.
 
@@ -8,7 +8,7 @@ The footage combines gameplay, the game’s roadside sequences and camera moves 
 
 ## Try “Rebel Yell”
 
-[Full trailer with “Rebel Yell”](../../Build/Thunder%20Alley%2069%20-%20Gameplay%20Trailer%20-%20Rebel%20Yell.mp4) · [30-second cut with “Rebel Yell”](../../Build/Thunder%20Alley%2069%20-%2030%20Second%20Spot%20-%20Rebel%20Yell.mp4)
+The alternate cuts are local builds. The MP3 and both videos are excluded from the repository.
 
 Run `python Tools/Trailer/make.py --rebel-yell --assemble` to mix the supplied MP3 with the game sounds and reuse the existing video. Omit `--assemble` to render the pictures again. Both versions save to separate files and leave the original trailers intact. [rebel.py](rebel.py) sets the timing for each cut.
 
